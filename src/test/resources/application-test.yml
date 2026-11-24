@@ -1,0 +1,11 @@
+spring:
+  jpa:
+    properties:
+      hibernate:
+        format_sql: false
+
+# Điền giá trị giả cho mọi property không có default trong application.yml,
+# để context khởi động được mà không cần file .env
+app:
+  storage:
+    local-dir: ${java.io.tmpdir}/lostfound-test
