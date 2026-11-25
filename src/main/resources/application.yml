@@ -43,6 +43,12 @@ management:
       probes:
         enabled: true
 
+app:
+  jwt:
+    secret-base64: ${JWT_SECRET:}
+    access-token-ttl: 30m
+    issuer: lostfound
+
 logging:
   level:
     root: INFO
