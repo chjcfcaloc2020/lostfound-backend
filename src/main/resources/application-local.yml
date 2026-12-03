@@ -22,11 +22,14 @@ spring:
 app:
   storage:
     endpoint: ${STORAGE_ENDPOINT:http://localhost:3900}
+    public-endpoint: ${STORAGE_PUBLIC_ENDPOINT:}
     region: ${STORAGE_REGION:us-east-1}
     path-style-access: ${STORAGE_PATH_STYLE:true}
     access-key: ${STORAGE_ACCESS_KEY}
     secret-key: ${STORAGE_SECRET_KEY}
     bucket: ${STORAGE_BUCKET:lost-found-images}
+    init-bucket: true
+    presigned-url-ttl: 5m
 
 logging:
   level:

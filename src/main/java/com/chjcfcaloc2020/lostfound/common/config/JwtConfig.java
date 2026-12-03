@@ -13,6 +13,7 @@ import org.springframework.security.oauth2.jwt.JwtValidators;
 
 import javax.crypto.SecretKey;
 import javax.crypto.spec.SecretKeySpec;
+import java.time.Clock;
 import java.util.Base64;
 
 @Configuration
@@ -53,5 +54,10 @@ public class JwtConfig {
         }
 
         return new SecretKeySpec(keyBytes, "HmacSHA256");
+    }
+
+    @Bean
+    public Clock clock() {
+        return Clock.systemUTC();
     }
 }
